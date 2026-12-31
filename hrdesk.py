@@ -234,7 +234,7 @@ def _login():
     env = dict(os.environ, DISPLAY=os.environ.get("DISPLAY") or ":1")
     print(f"Opening Chrome on {env['DISPLAY']} with profile {PROFILE}. Sign in, wait for "
           "HR Desk to load, then close the window.")
-    subprocess.run([CHROME, f"--user-data-dir={PROFILE}", "--no-first-run", "--new-window", URL], env=env)
+    subprocess.run([CHROME, f"--user-data-dir={PROFILE}", "--password-store=basic", "--no-first-run", "--new-window", URL], env=env)
 
 
 if __name__ == "__main__":

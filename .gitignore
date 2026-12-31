@@ -6,3 +6,5 @@ __pycache__/
 .venv/
 calendar-oauth-client.json
 calendar-token.json
+.env.*
+.claude/
