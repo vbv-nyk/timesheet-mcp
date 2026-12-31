@@ -106,3 +106,17 @@ Unless told otherwise, a normal workday is logged as:
 ## License
 
 MIT
+
+## HR Desk backend
+
+Set `BACKEND=hrdesk` and `HRDESK_URL=<web app /exec URL>` in `.env` to log hours to the HR Desk
+Apps Script web app instead of the Google Sheet. It drives a headless Chrome (Playwright, system
+`google-chrome`) that reuses a signed-in profile (`HRDESK_PROFILE`, default `~/.local/share/hrdesk-chrome`).
+
+```bash
+pip install -r requirements.txt
+python hrdesk.py login   # once: sign in in the Chrome window that opens
+python hrdesk.py check   # verify the saved sign-in (handy as a daily cron)
+```
+
+Rows are addressed by `posting_id` instead of sheet row numbers; `hrdesk_month_status` lists days short of hours.

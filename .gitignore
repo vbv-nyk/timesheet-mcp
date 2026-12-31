@@ -4,3 +4,7 @@ context.json
 __pycache__/
 *.pyc
 .venv/
+calendar-oauth-client.json
+calendar-token.json
+.env.*
+.claude/

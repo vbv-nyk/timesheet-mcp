@@ -1,3 +1,5 @@
 mcp
 gspread
 python-dotenv
+google-auth-oauthlib
+playwright
